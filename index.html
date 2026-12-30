@@ -11,9 +11,25 @@
    · fuente: enlace oficial, o "" si no hay.
    · El orden no importa: se acomodan solas por fecha (la más nueva primero).
    ════════════════════════════════════════════════════════════════ */
-const ACTUALIZADO = "2026-12-29";   // fecha de la última actualización (AAAA-MM-DD)
+const ACTUALIZADO = "2026-12-30";   // fecha de la última actualización (AAAA-MM-DD)
 
 const NOVEDADES = [
+  {
+    fecha: "2026-12-30",
+    empresa: "Alibaba",
+    titulo: "Alibaba lanza Qwen-Audio-4: voz en tiempo real, lectura en 138 idiomas y transcripción en 153",
+    resumen: "Alibaba presentó tres modelos de voz: uno para conversar en tiempo real que escucha y habla a la vez (desde unos 2.7 centavos de dólar por minuto), otro que convierte texto en voz en 138 idiomas y quedó primero en rankings de voz, y otro que transcribe 153 idiomas. Se usan por internet en la plataforma de Alibaba (no se descargan).",
+    importa: "Si algún día quieres que PIGOP lea avisos en voz alta o transcriba llamadas con las UPP, es una opción barata para comparar con Gemini. Por ahora no tienes que hacer nada.",
+    fuente: ""
+  },
+  {
+    fecha: "2026-12-21",
+    empresa: "Anthropic",
+    titulo: "Claude Opus 5.6 por API guarda tus datos 30 días (tu Claude Max no cambia)",
+    resumen: "Anthropic aclaró que quien usa Opus 5.6 conectándolo por API de autoservicio ahora tiene sus datos guardados 30 días para detectar ataques; solo empresas con acuerdo especial pueden pedir «cero retención». La prensa lo destacó el 29 y 30 de diciembre. Los planes Free, Pro, Max y Ultra, incluido Claude Code, no cambian.",
+    importa: "Tu Claude Max y Claude Code siguen igual. Pero si en PIGOP conectas Opus 5.6 por API, lo que envíes (por ejemplo datos de DEPP) se guardaría 30 días; para información delicada conviene usar otro modelo o pedir la excepción.",
+    fuente: "https://claude.com/changelog/claude-opus-5-6-data-retention"
+  },
   {
     fecha: "2026-12-29",
     empresa: "Google",
