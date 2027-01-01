@@ -11,9 +11,25 @@
    · fuente: enlace oficial, o "" si no hay.
    · El orden no importa: se acomodan solas por fecha (la más nueva primero).
    ════════════════════════════════════════════════════════════════ */
-const ACTUALIZADO = "2026-12-31";   // fecha de la última actualización (AAAA-MM-DD)
+const ACTUALIZADO = "2027-01-01";   // fecha de la última actualización (AAAA-MM-DD)
 
 const NOVEDADES = [
+  {
+    fecha: "2026-12-31",
+    empresa: "Anthropic",
+    titulo: "Anthropic pide disculpas por las fallas de privacidad en Claude y revisará qué datos recoge",
+    resumen: "Rahul Patil, jefe de ingeniería de Anthropic, se disculpó por los dos incidentes de privacidad de la semana (la prueba oculta en Claude Desktop y el envío de títulos de chats a Sift) y por avisar tarde. Prometió publicar reglas de privacidad, revisar a todos sus proveedores y dejar de recoger datos que no necesite. Aparte, un análisis de AppleInsider encontró en la app una segunda herramienta para identificar equipos («Glistening Summit»), que ya no viene desde la versión 20.10192.1 del 29 de diciembre.",
+    importa: "Como usas Claude Max en la app de escritorio, revisa que tengas Claude Desktop 20.10192.1 o más nueva (menú «Buscar actualizaciones»). Mientras Anthropic publica sus reglas, sigue sin poner datos sensibles de la Secretaría en los títulos de tus chats.",
+    fuente: "https://x.com/AnthropicAI/status/2138823724597948788"
+  },
+  {
+    fecha: "2026-12-31",
+    empresa: "OpenAI",
+    titulo: "OpenAI admite que la app de Codex enviaba código sin terminar aunque apagaras las analíticas",
+    resumen: "Thibault Sottiaux, responsable de Codex, confirmó que desde junio un error hacía que la app de Codex mandara a los servidores de OpenAI los cambios de código de tu computadora después de cada respuesta, aun con las analíticas apagadas. Ya lo detuvieron y dicen que ese código no se usó para entrenar si tenías el entrenamiento desactivado.",
+    importa: "Tú programas PIGOP con Claude Code, no con Codex, así que no te afecta directamente. Pero es un buen recordatorio: no dejes contraseñas ni archivos con claves del VPS dentro de las carpetas donde trabaja cualquier asistente de programación.",
+    fuente: "https://x.com/thsottiaux/status/2138705110570336332"
+  },
   {
     fecha: "2026-12-31",
     empresa: "xAI",
